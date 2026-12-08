@@ -2,222 +2,1532 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sahil Suriya | GenAI Engineer</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sahil Suriya | AI Engineer | Generative AI & Agentic Systems</title>
+
+<meta name="description" content="Sahil Suriya is an AI Engineer specializing in Generative AI, RAG systems, agentic AI, LLM applications, and scalable Python backend engineering.">
+
+<meta name="author" content="Sahil Suriya">
+<meta name="theme-color" content="#0a0a0f">
+
+<meta property="og:title" content="Sahil Suriya | AI Engineer">
+<meta property="og:description" content="Building intelligent AI systems, agentic applications, and production-grade LLM solutions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sahilsuriya.github.io">
+
+<link rel="canonical" href="https://sahilsuriya.github.io">
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#f7f7fb;--bg2:#eeeef7;--card:#fff;--border:rgba(20,20,60,.1);--text:#14142b;--muted:#5b5b78;--dim:#8a8aa3;--a:#5b50f0;--a2:#00a98a;--a3:#e5484d;--glow:rgba(91,80,240,.18);--nav:rgba(247,247,251,.78);
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0f;--bg2:#0f0f1a;--card:#13131f;--border:rgba(255,255,255,.08);--text:#f0eff8;--muted:#9a99b3;--dim:#6a6985;--a:#7d74ff;--a2:#00d4aa;--a3:#ff6b6b;--glow:rgba(108,99,255,.25);--nav:rgba(10,10,15,.72);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0a0a0f;--bg2:#0f0f1a;--card:#13131f;--border:rgba(255,255,255,.08);--text:#f0eff8;--muted:#9a99b3;--dim:#6a6985;--a:#7d74ff;--a2:#00d4aa;--a3:#ff6b6b;--glow:rgba(108,99,255,.25);--nav:rgba(10,10,15,.72);color-scheme:dark}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
-body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:101;backdrop-filter:blur(18px)}
-h1,h2,h3,.logo{font-family:'Syne',system-ui,sans-serif;letter-spacing:-.03em}
-a{color:inherit}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1rem 4vw;background:var(--nav);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
-.logo{font-weight:800;font-size:1.2rem;text-decoration:none}.logo span{color:var(--a)}
-.links{display:flex;gap:1.6rem;list-style:none}
-.links a{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s}
-.links a:hover{color:var(--text)}
-section{padding:5.5rem 4vw;max-width:1180px;margin:0 auto}
-.band{background:var(--bg2);max-width:none;padding:0}.band>.in{max-width:1180px;margin:0 auto;padding:5.5rem 4vw}
-.tag{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--a);display:flex;align-items:center;gap:10px;margin-bottom:.7rem}
-.tag::before{content:"";width:30px;height:1px;background:var(--a)}
-h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;line-height:1.1;margin-bottom:2.8rem}
-.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;position:relative;max-width:none;overflow:hidden;padding:4rem 4vw}
-.hero>*{position:relative;z-index:1;max-width:1180px;width:100%;margin-inline:auto}
-.orb{position:absolute!important;border-radius:50%;filter:blur(100px);pointer-events:none;max-width:none!important;width:520px!important;height:520px;background:var(--glow);top:-160px;right:-100px;z-index:0!important;animation:fl 9s ease-in-out infinite}
-.orb.o2{background:rgba(0,212,170,.12);top:auto;right:auto;bottom:-180px;left:-120px;width:420px!important;height:420px;animation-delay:-4s}
-@keyframes fl{50%{transform:translate(26px,-34px)}}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--card);color:var(--muted);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 15px;border-radius:99px;margin-bottom:1.6rem;width:fit-content}
-.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--a2);animation:pu 2s infinite}
-@keyframes pu{50%{opacity:.35;transform:scale(.7)}}
-h1{font-size:clamp(3.2rem,9vw,7rem);font-weight:800;line-height:.95;margin-bottom:1.4rem}
-.gr{background:linear-gradient(135deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--text);font-weight:500;margin-bottom:.8rem}
-.lead{color:var(--muted);max-width:600px;font-size:1.05rem;font-weight:300;margin-bottom:2rem}
-.cta{display:flex;gap:.9rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 26px;border-radius:9px;font-size:.9rem;font-weight:500;text-decoration:none;transition:transform .2s,box-shadow .2s}
-.b1{background:var(--a);color:#fff;box-shadow:0 8px 30px var(--glow)}.b1:hover{transform:translateY(-2px)}
-.b2{border:1px solid var(--border);background:var(--card)}.b2:hover{border-color:var(--a)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.5rem;margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--border)}
-.sn{font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;letter-spacing:-.04em;color:var(--a)}
-.sl{font-size:.8rem;color:var(--muted)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.7rem;transition:transform .25s,border-color .25s}
-.card:hover{transform:translateY(-4px);border-color:var(--a)}
-.about p{color:var(--muted);font-weight:300;margin-bottom:1rem}.about p strong{color:var(--text);font-weight:500}
-.mini h3{font-size:.98rem;margin:.3rem 0}.mini p{font-size:.84rem;color:var(--muted)}.mini .e{font-size:1.5rem}
-.tl{border-left:1px solid var(--border);margin-left:8px;padding-left:2rem}
-.tl .card{margin-bottom:1.6rem;position:relative}
-.tl .card::before{content:"";position:absolute;left:calc(-2rem - 6px);top:2rem;width:11px;height:11px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px var(--glow)}
-.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
-.top h3{font-size:1.15rem}.co{color:var(--muted);font-size:.88rem}
-.date{font-size:.76rem;border:1px solid var(--border);color:var(--a);padding:4px 12px;border-radius:99px;height:fit-content;white-space:nowrap}
-ul.ar{list-style:none;display:grid;gap:.6rem}
-ul.ar li{color:var(--muted);font-size:.92rem;font-weight:300;padding-left:1.3rem;position:relative}
-ul.ar li::before{content:"→";position:absolute;left:0;color:var(--a2)}
-ul.ar b{color:var(--text);font-weight:500}
-.proj .metric{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--a2);letter-spacing:-.04em;line-height:1}
-.proj .ml{font-size:.75rem;color:var(--dim);margin-bottom:1rem}
-.proj h3{font-size:1.1rem;margin-bottom:.6rem}.proj p{color:var(--muted);font-size:.88rem;font-weight:300;margin-bottom:1rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chip{font-size:.78rem;padding:5px 12px;border-radius:8px;background:var(--bg2);border:1px solid var(--border);color:var(--muted);transition:color .2s,border-color .2s}
-.chip:hover{color:var(--text);border-color:var(--a)}
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
-.sk h3{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--a);margin-bottom:1rem;font-family:'DM Sans',sans-serif;font-weight:500}
-.cert{display:flex;gap:.8rem;align-items:flex-start;color:var(--muted);font-size:.9rem}.cert i{font-style:normal}
-.edu h3{font-size:1.05rem}.edu .co{color:var(--a2);margin:.2rem 0 .6rem}.edu p{font-size:.85rem;color:var(--muted)}
-.contact{text-align:center}.contact .in2{max-width:640px;margin:0 auto}
-.contact p{color:var(--muted);margin-bottom:2rem}
-.cl{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
-.cl a{padding:12px 20px;border-radius:10px;border:1px solid var(--border);background:var(--card);text-decoration:none;font-size:.9rem;transition:transform .2s,border-color .2s}
-.cl a:hover{transform:translateY(-3px);border-color:var(--a)}
-footer{border-top:1px solid var(--border);padding:2rem 4vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--dim);font-size:.8rem;max-width:1180px;margin:0 auto}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.v{opacity:1;transform:none}
-@media(max-width:860px){.grid2{grid-template-columns:1fr}.links{display:none}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.orb{animation:none}}
+
+:root {
+--bg:#0a0a0f;
+--bg2:#10101a;
+--card:#151522;
+--border:rgba(255,255,255,.09);
+--text:#f3f2fa;
+--muted:#a09fb7;
+--dim:#74738d;
+--a:#8b80ff;
+--a2:#00d4aa;
+--glow:rgba(139,128,255,.2);
+--nav:rgba(10,10,15,.85);
+}
+
+* {
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html {
+scroll-behavior:smooth;
+scroll-padding-top:90px;
+}
+
+body {
+font-family:'DM Sans',sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.7;
+overflow-x:hidden;
+}
+
+h1,h2,h3,.logo {
+font-family:'Syne',sans-serif;
+letter-spacing:-.035em;
+}
+
+a {
+color:inherit;
+}
+
+nav {
+position:sticky;
+top:0;
+z-index:100;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 6%;
+background:var(--nav);
+backdrop-filter:blur(20px);
+border-bottom:1px solid var(--border);
+}
+
+.logo {
+font-size:1.4rem;
+font-weight:800;
+text-decoration:none;
+}
+
+.logo span {
+color:var(--a);
+}
+
+.links {
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.links a {
+text-decoration:none;
+color:var(--muted);
+font-size:.78rem;
+text-transform:uppercase;
+letter-spacing:.1em;
+transition:.2s;
+}
+
+.links a:hover {
+color:var(--a);
+}
+
+.menu-btn {
+display:none;
+background:none;
+border:1px solid var(--border);
+color:var(--text);
+padding:8px 12px;
+border-radius:8px;
+font-size:1.1rem;
+cursor:pointer;
+}
+
+section {
+max-width:1200px;
+margin:auto;
+padding:110px 6%;
+}
+
+.band {
+background:var(--bg2);
+}
+
+.band .inner {
+max-width:1200px;
+margin:auto;
+padding:110px 6%;
+}
+
+.tag {
+display:flex;
+align-items:center;
+gap:12px;
+color:var(--a);
+font-size:.75rem;
+letter-spacing:.2em;
+text-transform:uppercase;
+margin-bottom:18px;
+}
+
+.tag:before {
+content:"";
+width:32px;
+height:1px;
+background:var(--a);
+}
+
+h2 {
+font-size:clamp(2rem,4vw,3rem);
+line-height:1.15;
+margin-bottom:45px;
+}
+
+.hero {
+min-height:90vh;
+max-width:none;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:100px 8%;
+position:relative;
+overflow:hidden;
+}
+
+.hero-content {
+max-width:1200px;
+width:100%;
+margin:auto;
+position:relative;
+z-index:2;
+}
+
+.orb {
+position:absolute;
+width:500px;
+height:500px;
+background:var(--glow);
+filter:blur(110px);
+border-radius:50%;
+top:-150px;
+right:-100px;
+pointer-events:none;
+}
+
+.orb2 {
+position:absolute;
+width:400px;
+height:400px;
+background:rgba(0,212,170,.12);
+filter:blur(110px);
+border-radius:50%;
+bottom:-150px;
+left:-100px;
+pointer-events:none;
+}
+
+.pill {
+display:inline-flex;
+align-items:center;
+gap:10px;
+padding:7px 16px;
+border:1px solid var(--border);
+border-radius:50px;
+background:var(--card);
+font-size:.76rem;
+letter-spacing:.08em;
+text-transform:uppercase;
+color:var(--muted);
+margin-bottom:30px;
+}
+
+.pill:before {
+content:"";
+width:8px;
+height:8px;
+border-radius:50%;
+background:var(--a2);
+}
+
+h1 {
+font-size:clamp(4rem,10vw,8rem);
+line-height:.95;
+margin-bottom:25px;
+}
+
+.gradient {
+background:linear-gradient(120deg,var(--a),var(--a2));
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
+.role {
+font-size:clamp(1.1rem,2vw,1.5rem);
+font-weight:500;
+margin-bottom:18px;
+}
+
+.lead {
+max-width:680px;
+font-size:1.05rem;
+color:var(--muted);
+font-weight:300;
+margin-bottom:35px;
+}
+
+.cta {
+display:flex;
+flex-wrap:wrap;
+gap:14px;
+}
+
+.btn {
+display:inline-block;
+padding:13px 25px;
+border-radius:9px;
+text-decoration:none;
+font-size:.9rem;
+font-weight:600;
+transition:.25s;
+}
+
+.primary {
+background:var(--a);
+color:#fff;
+box-shadow:0 8px 30px var(--glow);
+}
+
+.primary:hover {
+transform:translateY(-3px);
+}
+
+.secondary {
+border:1px solid var(--border);
+background:var(--card);
+}
+
+.secondary:hover {
+border-color:var(--a);
+transform:translateY(-3px);
+}
+
+.stats {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+max-width:900px;
+margin-top:75px;
+padding-top:30px;
+border-top:1px solid var(--border);
+}
+
+.stat-number {
+font-family:'Syne',sans-serif;
+font-size:2.3rem;
+font-weight:800;
+color:var(--a);
+}
+
+.stat-label {
+font-size:.8rem;
+color:var(--muted);
+}
+
+.grid2 {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+}
+
+.card {
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+padding:28px;
+transition:.25s;
+}
+
+.card:hover {
+transform:translateY(-4px);
+border-color:var(--a);
+}
+
+.about p {
+color:var(--muted);
+margin-bottom:18px;
+font-weight:300;
+}
+
+.about strong {
+color:var(--text);
+font-weight:600;
+}
+
+.mini h3 {
+font-size:1rem;
+margin:10px 0;
+}
+
+.mini p {
+font-size:.85rem;
+color:var(--muted);
+}
+
+.icon {
+font-size:1.7rem;
+}
+
+.timeline {
+border-left:1px solid var(--border);
+margin-left:10px;
+padding-left:35px;
+}
+
+.timeline .card {
+position:relative;
+margin-bottom:25px;
+}
+
+.timeline .card:before {
+content:"";
+position:absolute;
+width:12px;
+height:12px;
+border-radius:50%;
+background:var(--a);
+left:-42px;
+top:35px;
+box-shadow:0 0 0 5px var(--glow);
+}
+
+.top {
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+margin-bottom:20px;
+}
+
+.top h3 {
+font-size:1.2rem;
+}
+
+.company {
+color:var(--a2);
+font-size:.9rem;
+margin-top:4px;
+}
+
+.date {
+font-size:.75rem;
+color:var(--a);
+border:1px solid var(--border);
+border-radius:50px;
+padding:5px 13px;
+height:fit-content;
+}
+
+ul.points {
+list-style:none;
+display:grid;
+gap:12px;
+}
+
+ul.points li {
+position:relative;
+padding-left:20px;
+color:var(--muted);
+font-size:.91rem;
+font-weight:300;
+}
+
+ul.points li:before {
+content:"→";
+position:absolute;
+left:0;
+color:var(--a2);
+}
+
+ul.points b {
+color:var(--text);
+font-weight:600;
+}
+
+.project-grid {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
+}
+
+.project {
+display:flex;
+flex-direction:column;
+}
+
+.project.featured {
+grid-column:span 2;
+border-color:rgba(139,128,255,.4);
+background:linear-gradient(135deg,#19182b,#13131f);
+}
+
+.project-label {
+display:inline-block;
+font-size:.7rem;
+text-transform:uppercase;
+letter-spacing:.12em;
+color:var(--a2);
+margin-bottom:15px;
+}
+
+.metric {
+font-family:'Syne',sans-serif;
+font-size:2rem;
+font-weight:800;
+color:var(--a2);
+margin-bottom:5px;
+}
+
+.metric-label {
+font-size:.76rem;
+color:var(--dim);
+margin-bottom:20px;
+}
+
+.project h3 {
+font-size:1.25rem;
+margin-bottom:12px;
+}
+
+.project p {
+color:var(--muted);
+font-size:.9rem;
+font-weight:300;
+margin-bottom:22px;
+}
+
+.project-links {
+display:flex;
+gap:18px;
+margin-top:auto;
+padding-top:20px;
+}
+
+.project-links a {
+text-decoration:none;
+font-size:.83rem;
+color:var(--a);
+}
+
+.project-links a:hover {
+color:var(--a2);
+}
+
+.chips {
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-top:10px;
+}
+
+.chip {
+font-size:.75rem;
+padding:6px 11px;
+border-radius:7px;
+background:var(--bg2);
+border:1px solid var(--border);
+color:var(--muted);
+}
+
+.skills-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.skill-card h3 {
+font-size:.8rem;
+letter-spacing:.12em;
+text-transform:uppercase;
+color:var(--a);
+margin-bottom:18px;
+}
+
+.cert-list {
+display:grid;
+gap:17px;
+}
+
+.cert {
+display:flex;
+gap:12px;
+align-items:flex-start;
+font-size:.9rem;
+color:var(--muted);
+}
+
+.education h3 {
+font-size:1.1rem;
+}
+
+.education .company {
+margin:8px 0;
+}
+
+.education p {
+color:var(--muted);
+font-size:.88rem;
+}
+
+.contact {
+text-align:center;
+}
+
+.contact-content {
+max-width:680px;
+margin:auto;
+}
+
+.contact p {
+color:var(--muted);
+margin-bottom:30px;
+}
+
+.contact-links {
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.contact-links a {
+text-decoration:none;
+padding:12px 20px;
+border:1px solid var(--border);
+border-radius:9px;
+background:var(--card);
+font-size:.88rem;
+transition:.2s;
+}
+
+.contact-links a:hover {
+border-color:var(--a);
+transform:translateY(-3px);
+}
+
+footer {
+max-width:1200px;
+margin:auto;
+padding:30px 6%;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:15px;
+color:var(--dim);
+font-size:.8rem;
+border-top:1px solid var(--border);
+}
+
+.reveal {
+opacity:0;
+transform:translateY(25px);
+transition:.7s ease;
+}
+
+.reveal.visible {
+opacity:1;
+transform:none;
+}
+
+@media(max-width:900px) {
+
+.skills-grid {
+grid-template-columns:repeat(2,1fr);
+}
+
+.stats {
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:760px) {
+
+.menu-btn {
+display:block;
+}
+
+.links {
+display:none;
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+padding:25px 6%;
+background:var(--bg);
+border-bottom:1px solid var(--border);
+flex-direction:column;
+gap:22px;
+}
+
+.links.open {
+display:flex;
+}
+
+.grid2,
+.project-grid,
+.skills-grid {
+grid-template-columns:1fr;
+}
+
+.project.featured {
+grid-column:span 1;
+}
+
+section,
+.band .inner {
+padding:80px 6%;
+}
+
+.hero {
+min-height:85vh;
+padding:80px 6%;
+}
+
+h1 {
+font-size:clamp(3.8rem,16vw,6rem);
+}
+
+.stats {
+gap:20px;
+margin-top:55px;
+}
+
+.timeline {
+padding-left:25px;
+}
+
+.timeline .card:before {
+left:-32px;
+}
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+html {
+scroll-behavior:auto;
+}
+
+*,*::before,*::after {
+animation:none!important;
+transition:none!important;
+}
+
+.reveal {
+opacity:1;
+transform:none;
+}
+
+}
+
 </style>
 </head>
+
 <body>
+
 <nav>
-  <a href="#top" class="logo">SS<span>.</span></a>
-  <ul class="links"><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+
+<a href="#top" class="logo">SS<span>.</span></a>
+
+<ul class="links" id="navLinks">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
 </nav>
 
+
+<!-- HERO -->
+
 <header class="hero" id="top">
-  <div class="orb"></div><div class="orb o2"></div>
-  <div class="pill">Open to GenAI roles</div>
-  <h1>Sahil<br><span class="gr">Suriya</span></h1>
-  <div class="role">GenAI Engineer · RAG &amp; Agentic LLM Applications</div>
-  <p class="lead">I ship RAG and agentic LLM applications as FastAPI services — from retrieval design and data ingestion to API performance tuning and cloud deployment.</p>
-  <div class="cta"><a class="btn b1" href="#projects">View Projects</a><a class="btn b2" href="Sahil_Suriya_Resume_GenAI_Engineer.pdf" download>Download Resume</a><a class="btn b2" href="#contact">Get in touch</a></div>
-  <div class="stats">
-    <div><div class="sn">70→88%</div><div class="sl">RAG answer relevance</div></div>
-    <div><div class="sn">99.9%</div><div class="sl">API uptime in production</div></div>
-    <div><div class="sn">40%</div><div class="sl">API latency reduction</div></div>
-    <div><div class="sn">65→85%</div><div class="sl">Extraction accuracy</div></div>
-  </div>
+
+<div class="orb"></div>
+<div class="orb2"></div>
+
+<div class="hero-content">
+
+<div class="pill">AI Engineer · Open to Opportunities</div>
+
+<h1>
+Sahil<br>
+<span class="gradient">Suriya</span>
+</h1>
+
+<div class="role">
+AI Engineer | Generative AI · RAG · Agentic Systems
+</div>
+
+<p class="lead">
+I build intelligent AI applications that solve real-world problems. My work spans agentic AI architectures, retrieval-augmented generation, LLM-powered workflows, and scalable Python backends — from system design and implementation to deployment.
+</p>
+
+<div class="cta">
+
+<a href="#projects" class="btn primary">Explore My Work →</a>
+
+<a href="Sahil_Suriya_AI_Engineer_Resume.pdf"
+class="btn secondary"
+download>
+Download Resume ↓
+</a>
+
+<a href="#contact" class="btn secondary">Let's Connect</a>
+
+</div>
+
+
+<div class="stats">
+
+<div>
+<div class="stat-number">99.9%</div>
+<div class="stat-label">API Uptime</div>
+</div>
+
+<div>
+<div class="stat-number">40%</div>
+<div class="stat-label">API Latency Reduction</div>
+</div>
+
+<div>
+<div class="stat-number">70→88%</div>
+<div class="stat-label">RAG Answer Relevance</div>
+</div>
+
+<div>
+<div class="stat-number">95%+</div>
+<div class="stat-label">Voice Intent Recognition</div>
+</div>
+
+</div>
+
+</div>
 </header>
 
-<div class="band" id="about"><div class="in">
-  <div class="tag">Profile</div><h2 class="rv">Turning requirements into<br>deployed LLM features</h2>
-  <div class="grid2">
-    <div class="about rv">
-      <p>AI engineer with <strong>1+ year of production experience</strong> building RAG and agentic LLM applications served through <strong>FastAPI</strong>.</p>
-      <p>I work directly with <strong>product and business stakeholders</strong> to translate requirements into working, deployed features — covering retrieval design, ingestion pipelines, evaluation and cloud deployment.</p>
-      <p>Hands-on with <strong>LangChain, FAISS/Chroma, embeddings, prompt engineering, LoRA/QLoRA fine-tuning</strong> and LLMs including Gemini, LLaMA, Hugging Face and Groq. <strong>Microsoft-certified</strong> on the Foundry SDK.</p>
-    </div>
-    <div class="grid2 rv">
-      <div class="card mini"><div class="e">🧠</div><h3>RAG &amp; Agents</h3><p>Retrieval, chunking, tool calling and evaluation.</p></div>
-      <div class="card mini"><div class="e">⚡</div><h3>FastAPI Backends</h3><p>Caching, indexing and query optimization.</p></div>
-      <div class="card mini"><div class="e">🎙️</div><h3>Voice &amp; NLP</h3><p>Speech-to-text and LLM transaction workflows.</p></div>
-      <div class="card mini"><div class="e">☁️</div><h3>Cloud &amp; DevOps</h3><p>Azure, AWS, Docker and Git workflows.</p></div>
-    </div>
-  </div>
-</div></div>
+
+<!-- ABOUT -->
+
+<div class="band" id="about">
+
+<div class="inner">
+
+<div class="tag">About Me</div>
+
+<h2 class="reveal">
+Engineering AI systems<br>
+that move beyond prototypes.
+</h2>
+
+<div class="grid2">
+
+<div class="about reveal">
+
+<p>
+I'm an <strong>AI Engineer with 1+ year of professional experience</strong> building Generative AI applications, RAG systems, and Python backend services.
+</p>
+
+<p>
+At VectorStack, I've worked on production-oriented AI applications and backend infrastructure, translating business requirements into functional engineering solutions.
+</p>
+
+<p>
+My technical interests include <strong>agentic AI, multi-agent orchestration, retrieval optimization, LLM evaluation, document intelligence, and AI-powered automation.</strong>
+</p>
+
+<p>
+Outside my professional work, I'm developing <strong>NexaOps AI</strong>, an independent multi-industry agentic AI platform focused on transforming business workflows.
+</p>
+
+<p>
+I enjoy taking ownership of engineering problems, learning emerging technologies, and building systems with practical business value.
+</p>
+
+</div>
+
+
+<div class="grid2 reveal">
+
+<div class="card mini">
+<div class="icon">🧠</div>
+<h3>Generative AI</h3>
+<p>LLMs, RAG architectures, embeddings, and intelligent retrieval.</p>
+</div>
+
+<div class="card mini">
+<div class="icon">🤖</div>
+<h3>Agentic Systems</h3>
+<p>Tool calling, orchestration, autonomous workflows, and HITL.</p>
+</div>
+
+<div class="card mini">
+<div class="icon">⚡</div>
+<h3>Backend Engineering</h3>
+<p>Python, FastAPI, REST APIs, databases, and performance optimization.</p>
+</div>
+
+<div class="card mini">
+<div class="icon">☁️</div>
+<h3>Cloud & Infrastructure</h3>
+<p>Docker, AWS, Azure, and scalable application architecture.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- EXPERIENCE -->
 
 <section id="experience">
-  <div class="tag">Experience</div><h2 class="rv">Where I’ve worked</h2>
-  <div class="tl">
-    <div class="card rv">
-      <div class="top"><div><h3>AI/ML Engineer</h3><div class="co">VectorStack · Bangalore</div></div><span class="date">Sep 2025 – Present</span></div>
-      <ul class="ar">
-        <li>Built an end-to-end <b>RAG chatbot</b> with FastAPI and MongoDB for domain-specific QA; engineered custom <b>temporal alignment algorithms</b> mapping transcripts to race events, lifting answer relevance from <b>70% to 88%</b>.</li>
-        <li>Developed and scaled FastAPI backend infrastructure for a complex <b>logistics shipping platform</b>, achieving <b>99.9% API uptime</b> across critical Admin and vendor onboarding services.</li>
-        <li>Cut API end-to-end latency by <b>40%</b> via query optimization and data indexing, while handling multi-source unstructured text ingestion pipelines.</li>
-        <li>Partnered with product and business stakeholders to turn requirements into deployed LLM-powered features.</li>
-      </ul>
-    </div>
-    <div class="card rv">
-      <div class="top"><div><h3>AI Data Curation &amp; RLHF Intern</h3><div class="co">Skypoint · Bangalore</div></div><span class="date">Mar 2024 – May 2024</span></div>
-      <ul class="ar">
-        <li>Automated RLHF data collection with Python and Selenium, improving collection efficiency by <b>30%</b>; built preprocessing pipelines delivering <b>95% clean</b> datasets for model training.</li>
-        <li>Engineered data ingestion that cut processing time by <b>25%</b>, saving 2 hours per training run.</li>
-      </ul>
-    </div>
-  </div>
+
+<div class="tag">Professional Experience</div>
+
+<h2 class="reveal">Experience & Impact</h2>
+
+<div class="timeline">
+
+<div class="card reveal">
+
+<div class="top">
+
+<div>
+<h3>AI/ML Engineer</h3>
+<div class="company">VectorStack · Bengaluru, India</div>
+</div>
+
+<span class="date">September 2025 – Present</span>
+
+</div>
+
+<ul class="points">
+
+<li>
+Developed an end-to-end <b>RAG chatbot</b> using Python, FastAPI, and MongoDB, implementing custom temporal alignment algorithms to map transcripts to race events and improve answer relevance from <b>70% to 88%</b>.
+</li>
+
+<li>
+Built and optimized backend services for a <b>logistics shipping platform</b>, supporting critical administrative and vendor onboarding workflows with <b>99.9% API uptime</b>.
+</li>
+
+<li>
+Improved API performance through database indexing and query optimization, reducing end-to-end latency by <b>40%</b>.
+</li>
+
+<li>
+Collaborated with product and business stakeholders to translate requirements into deployable AI-powered features.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="card reveal">
+
+<div class="top">
+
+<div>
+<h3>AI Data Curation & RLHF Intern</h3>
+<div class="company">Skypoint · Bengaluru, India</div>
+</div>
+
+<span class="date">March 2024 – May 2024</span>
+
+</div>
+
+<ul class="points">
+
+<li>
+Automated RLHF data collection workflows using Python and Selenium, improving collection efficiency by <b>30%</b>.
+</li>
+
+<li>
+Developed data preprocessing pipelines that delivered <b>95% clean datasets</b> for model training.
+</li>
+
+<li>
+Optimized ingestion workflows, reducing processing time by <b>25%</b> and saving approximately two hours per training run.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
 </section>
 
-<div class="band" id="projects"><div class="in">
-  <div class="tag">Projects</div><h2 class="rv">What I’ve built</h2>
-  <div class="grid2">
-    <div class="card proj rv"><div class="metric">65→85%</div><div class="ml">extraction accuracy · 70% less search time</div>
-      <h3>Agentic RAG Document QA Chatbot</h3>
-      <p>Agent-based RAG system in Python using LangChain + FAISS, retrieving across 100+ PDF, DOCX, HTML and CSV documents as a reusable enterprise-search component. LLaMA-based retrievers and an embedding pipeline cut analyst document-search time by 70% in a pilot with 3 internal teams.</p>
-      <div class="chips"><span class="chip">LangChain</span><span class="chip">FAISS</span><span class="chip">LLaMA</span><span class="chip">Embeddings</span></div></div>
-    <div class="card proj rv"><div class="metric">95%+</div><div class="ml">command recognition · 10 transaction types</div>
-      <h3>LLM-Powered Voice Assistant for Financial Transactions</h3>
-      <p>Secure voice assistant using Gemini and Google Speech-to-Text for natural-language financial transactions. Presented at GHCI Hackathon 2025, Bangalore.</p>
-      <div class="chips"><span class="chip">Gemini</span><span class="chip">Speech-to-Text</span><span class="chip">NLP</span></div></div>
-    <div class="card proj rv"><div class="metric">−90%</div><div class="ml">manual analysis time · 15+ sources</div>
-      <h3>News Summarization &amp; Sentiment Analysis</h3>
-      <p>FastAPI NLP service aggregating news from 15+ sources with transformer-based summarization, comparative sentiment scoring and automated daily digests for 5 business stakeholders.</p>
-      <div class="chips"><span class="chip">FastAPI</span><span class="chip">Transformers</span><span class="chip">Sentiment</span></div></div>
-    <div class="card proj rv"><div class="metric">70→88%</div><div class="ml">answer relevance · production</div>
-      <h3>Temporal-Aware RAG Chatbot (VectorStack)</h3>
-      <p>Domain-specific QA chatbot on FastAPI and MongoDB with custom alignment algorithms that map transcripts to race events for far more relevant answers.</p>
-      <div class="chips"><span class="chip">FastAPI</span><span class="chip">MongoDB</span><span class="chip">RAG</span></div></div>
-  </div>
-</div></div>
+
+<!-- PROJECTS -->
+
+<div class="band" id="projects">
+
+<div class="inner">
+
+<div class="tag">Selected Projects</div>
+
+<h2 class="reveal">Things I've built</h2>
+
+<div class="project-grid">
+
+
+<!-- NEXAOPS -->
+
+<div class="card project featured reveal">
+
+<div class="project-label">★ Featured Independent Project · In Development</div>
+
+<div class="metric">Multi-Industry AI</div>
+
+<div class="metric-label">
+Agentic AI · Business Process Automation · Multi-Tenant Architecture
+</div>
+
+<h3>NexaOps AI — Multi-Industry Agentic AI Operating Platform</h3>
+
+<p>
+Building a multi-tenant AI operating platform designed to help businesses automate complex workflows across Wholesale, Construction, Legal, Agriculture, Insurance, Government Documentation, and Manufacturing.
+
+The platform combines industry-specific AI workspaces, document intelligence, RAG-powered retrieval, configurable LLM providers, and tool integrations to support business operations.
+
+Its architecture incorporates tenant isolation, role-based access control, human-in-the-loop approvals, audit logging, and structured business workflows. The goal is to move beyond standalone chatbots toward AI systems that can execute meaningful business tasks with appropriate oversight.
+</p>
+
+<div class="chips">
+
+<span class="chip">Python</span>
+<span class="chip">FastAPI</span>
+<span class="chip">LangGraph</span>
+<span class="chip">LangChain</span>
+<span class="chip">Next.js</span>
+<span class="chip">TypeScript</span>
+<span class="chip">PostgreSQL</span>
+<span class="chip">Qdrant</span>
+<span class="chip">OpenSearch</span>
+<span class="chip">Redis</span>
+<span class="chip">Groq</span>
+<span class="chip">Docker</span>
+<span class="chip">MCP Integrations</span>
+
+</div>
+
+<div class="project-links">
+
+<a href="https://github.com/sahilsuriya/nexaops"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+
+</div>
+
+</div>
+
+
+<!-- HEALTHQUERY -->
+
+<div class="card project reveal">
+
+<div class="project-label">AI SaaS · Independent Project</div>
+
+<h3>HealthQuery AI — Healthcare Document Intelligence</h3>
+
+<p>
+Developing a multi-tenant RAG application for querying healthcare and insurance documents. The system combines dense vector retrieval with BM25-based keyword search and reciprocal rank fusion to improve document retrieval.
+
+Designed around tenant-level document isolation, asynchronous ingestion, and source-grounded responses.
+</p>
+
+<div class="chips">
+<span class="chip">Python</span>
+<span class="chip">FastAPI</span>
+<span class="chip">RAG</span>
+<span class="chip">Qdrant</span>
+<span class="chip">OpenSearch</span>
+<span class="chip">Redis</span>
+<span class="chip">Docker</span>
+</div>
+
+<div class="project-links">
+<a href="https://github.com/sahilsuriya/healthquery-ai"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+</div>
+
+</div>
+
+
+<!-- PRODUCTION RAG -->
+
+<div class="card project reveal">
+
+<div class="project-label">Enterprise Search · AI Engineering</div>
+
+<div class="metric">65 → 85%</div>
+
+<div class="metric-label">Extraction Accuracy</div>
+
+<h3>Agentic RAG Document QA System</h3>
+
+<p>
+Built an agent-based document QA application using LangChain and FAISS, enabling retrieval across 100+ PDF, DOCX, HTML, and CSV documents.
+
+Implemented document ingestion, embedding generation, semantic retrieval, and LLM-powered question answering to support enterprise knowledge discovery.
+</p>
+
+<div class="chips">
+<span class="chip">LangChain</span>
+<span class="chip">FAISS</span>
+<span class="chip">LLaMA</span>
+<span class="chip">Embeddings</span>
+<span class="chip">Python</span>
+</div>
+
+<div class="project-links">
+<a href="https://github.com/sahilsuriya/Rag-chatbot"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+</div>
+
+</div>
+
+
+<!-- VOICE AI -->
+
+<div class="card project reveal">
+
+<div class="project-label">Conversational AI · GHCI Hackathon 2025</div>
+
+<div class="metric">95%+</div>
+
+<div class="metric-label">Command Recognition · 10 Transaction Types</div>
+
+<h3>LLM-Powered Voice Banking Assistant</h3>
+
+<p>
+Developed a voice-based financial assistant using Google Gemini and Speech-to-Text, enabling users to interact with financial workflows through natural language.
+
+Presented the project at GHCI Hackathon 2025 in Bengaluru.
+</p>
+
+<div class="chips">
+<span class="chip">Gemini</span>
+<span class="chip">Speech-to-Text</span>
+<span class="chip">Python</span>
+<span class="chip">NLP</span>
+</div>
+
+<div class="project-links">
+<a href="https://github.com/sahilsuriya/voice-banking-assistant"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+</div>
+
+</div>
+
+
+<!-- NEWS AI -->
+
+<div class="card project reveal">
+
+<div class="project-label">NLP · Backend Engineering</div>
+
+<div class="metric">15+ Sources</div>
+
+<div class="metric-label">Automated News Intelligence</div>
+
+<h3>News Summarization & Sentiment Analysis</h3>
+
+<p>
+Developed a FastAPI-based NLP application that aggregates news from multiple sources and applies transformer-based summarization and sentiment analysis to generate consolidated insights and daily digests.
+</p>
+
+<div class="chips">
+<span class="chip">FastAPI</span>
+<span class="chip">Transformers</span>
+<span class="chip">NLP</span>
+<span class="chip">Sentiment Analysis</span>
+</div>
+
+<div class="project-links">
+<a href="https://github.com/sahilsuriya/news_summarization"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+</div>
+
+</div>
+
+
+<!-- PORTFOLIO -->
+
+<div class="card project reveal">
+
+<div class="project-label">Web Development · Personal Project</div>
+
+<h3>Developer Portfolio</h3>
+
+<p>
+Designed and developed a responsive portfolio to showcase AI engineering experience, technical projects, and professional achievements.
+</p>
+
+<div class="chips">
+<span class="chip">HTML</span>
+<span class="chip">CSS</span>
+<span class="chip">JavaScript</span>
+<span class="chip">GitHub Pages</span>
+</div>
+
+<div class="project-links">
+<a href="https://github.com/sahilsuriya/sahilsuriya.github.io"
+target="_blank" rel="noopener noreferrer">
+GitHub Repository ↗
+</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- SKILLS -->
 
 <section id="skills">
-  <div class="tag">Skills</div><h2 class="rv">Technical toolkit</h2>
-  <div class="sk">
-    <div class="card rv"><h3>LLM / GenAI</h3><div class="chips"><span class="chip">LangChain</span><span class="chip">RAG Architecture</span><span class="chip">Agentic AI</span><span class="chip">AI Agents</span><span class="chip">Tool/Function Calling</span><span class="chip">Prompt Engineering</span><span class="chip">Embeddings</span><span class="chip">Semantic Search</span><span class="chip">Chunking</span><span class="chip">LLM Evaluation</span><span class="chip">LangSmith</span><span class="chip">LoRA / QLoRA / PEFT</span></div></div>
-    <div class="card rv"><h3>Models &amp; Platforms</h3><div class="chips"><span class="chip">Microsoft Foundry SDK</span><span class="chip">Azure OpenAI</span><span class="chip">Gemini</span><span class="chip">LLaMA</span><span class="chip">Hugging Face</span><span class="chip">BERT</span><span class="chip">Groq</span></div></div>
-    <div class="card rv"><h3>Vector Stores &amp; Data</h3><div class="chips"><span class="chip">FAISS</span><span class="chip">Chroma</span><span class="chip">MongoDB</span><span class="chip">SQL</span><span class="chip">Data Ingestion / ETL</span></div></div>
-    <div class="card rv"><h3>Languages &amp; Backend</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">API Design</span><span class="chip">Caching</span><span class="chip">Query Optimization</span></div></div>
-    <div class="card rv"><h3>Cloud &amp; DevOps</h3><div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitHub</span></div></div>
-    <div class="card rv"><h3>ML / NLP</h3><div class="chips"><span class="chip">NLP</span><span class="chip">Transformers</span><span class="chip">Deep Learning</span><span class="chip">Scikit-Learn</span><span class="chip">TensorFlow</span><span class="chip">Model Evaluation</span></div></div>
-  </div>
+
+<div class="tag">Technical Expertise</div>
+
+<h2 class="reveal">Technologies & Tools</h2>
+
+<div class="skills-grid">
+
+
+<div class="card skill-card reveal">
+
+<h3>Generative AI & LLMs</h3>
+
+<div class="chips">
+<span class="chip">RAG Architecture</span>
+<span class="chip">Agentic AI</span>
+<span class="chip">LangChain</span>
+<span class="chip">LangGraph</span>
+<span class="chip">Tool Calling</span>
+<span class="chip">Prompt Engineering</span>
+<span class="chip">Embeddings</span>
+<span class="chip">Semantic Search</span>
+<span class="chip">LLM Evaluation</span>
+<span class="chip">LoRA / QLoRA</span>
+<span class="chip">PEFT</span>
+</div>
+
+</div>
+
+
+<div class="card skill-card reveal">
+
+<h3>Models & Platforms</h3>
+
+<div class="chips">
+<span class="chip">Azure OpenAI</span>
+<span class="chip">Microsoft Foundry</span>
+<span class="chip">Google Gemini</span>
+<span class="chip">LLaMA</span>
+<span class="chip">Hugging Face</span>
+<span class="chip">BERT</span>
+<span class="chip">Groq</span>
+</div>
+
+</div>
+
+
+<div class="card skill-card reveal">
+
+<h3>Vector Databases & Data</h3>
+
+<div class="chips">
+<span class="chip">Qdrant</span>
+<span class="chip">FAISS</span>
+<span class="chip">Chroma</span>
+<span class="chip">OpenSearch</span>
+<span class="chip">MongoDB</span>
+<span class="chip">PostgreSQL</span>
+<span class="chip">Redis</span>
+<span class="chip">ETL Pipelines</span>
+</div>
+
+</div>
+
+
+<div class="card skill-card reveal">
+
+<h3>Programming & Backend</h3>
+
+<div class="chips">
+<span class="chip">Python</span>
+<span class="chip">SQL</span>
+<span class="chip">FastAPI</span>
+<span class="chip">Flask</span>
+<span class="chip">REST APIs</span>
+<span class="chip">SQLAlchemy</span>
+<span class="chip">Pydantic</span>
+<span class="chip">API Optimization</span>
+</div>
+
+</div>
+
+
+<div class="card skill-card reveal">
+
+<h3>Cloud & DevOps</h3>
+
+<div class="chips">
+<span class="chip">Microsoft Azure</span>
+<span class="chip">AWS</span>
+<span class="chip">Docker</span>
+<span class="chip">Git</span>
+<span class="chip">GitHub</span>
+<span class="chip">CI/CD</span>
+</div>
+
+</div>
+
+
+<div class="card skill-card reveal">
+
+<h3>Machine Learning & NLP</h3>
+
+<div class="chips">
+<span class="chip">Machine Learning</span>
+<span class="chip">Deep Learning</span>
+<span class="chip">NLP</span>
+<span class="chip">Transformers</span>
+<span class="chip">Scikit-Learn</span>
+<span class="chip">TensorFlow</span>
+<span class="chip">Model Evaluation</span>
+</div>
+
+</div>
+
+</div>
+
 </section>
 
-<div class="band"><div class="in">
-  <div class="grid2">
-    <div class="rv"><div class="tag">Certifications</div><h2>Credentials</h2>
-      <div class="card" style="display:grid;gap:.9rem">
-        <div class="cert"><i>🎓</i>Develop an AI app with the Microsoft Foundry SDK — Microsoft Learn</div>
-        <div class="cert"><i>🎓</i>Python for Data Science — IIT Madras</div>
-        <div class="cert"><i>🎓</i>Python for Data Science, AI &amp; Development — IBM</div>
-        <div class="cert"><i>🎓</i>Machine Learning — Simplilearn</div>
-      </div></div>
-    <div class="rv"><div class="tag">Achievements</div><h2>Publications &amp; wins</h2>
-      <div class="card" style="display:grid;gap:.9rem">
-        <div class="cert"><i>🏆</i>GHCI Hackathon 2025 presenter, Bangalore</div>
-        <div class="cert"><i>💻</i>LeetCode: 150+ data structures &amp; algorithms problems solved</div>
-        <div class="cert"><i>📄</i>Journal publication: Automated Timetable Generator System — constraint-based academic scheduling</div>
-        <div class="cert"><i>📄</i>Journal publication: Blog AI Project — AI-powered long-form content generation</div>
-      </div></div>
-  </div>
-</div></div>
+
+<!-- CERTIFICATIONS -->
+
+<div class="band">
+
+<div class="inner">
+
+<div class="grid2">
+
+<div class="reveal">
+
+<div class="tag">Certifications</div>
+
+<h2>Credentials</h2>
+
+<div class="card cert-list">
+
+<div class="cert">🎓 Develop an AI App with the Microsoft Foundry SDK — Microsoft Learn</div>
+
+<div class="cert">🎓 Python for Data Science — IIT Madras</div>
+
+<div class="cert">🎓 Python for Data Science, AI & Development — IBM</div>
+
+<div class="cert">🎓 Machine Learning — Simplilearn</div>
+
+</div>
+
+</div>
+
+
+<div class="reveal">
+
+<div class="tag">Achievements</div>
+
+<h2>Beyond Engineering</h2>
+
+<div class="card cert-list">
+
+<div class="cert">🏆 GHCI Hackathon 2025 — Project Presenter</div>
+
+<div class="cert">💻 Solved 150+ Data Structures & Algorithms problems on LeetCode</div>
+
+<div class="cert">📄 Research Publication — Automated Timetable Generator System</div>
+
+<div class="cert">📄 Research Publication — Blog AI Project</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- EDUCATION -->
 
 <section id="education">
-  <div class="tag">Education</div><h2 class="rv">Academic background</h2>
-  <div class="grid2">
-    <div class="card edu rv"><h3>Master of Computer Applications (MCA)</h3><div class="co">Dr. Ambedkar Institute of Technology, Bangalore</div><p>Dec 2023 – Sep 2025<br>Data Structures &amp; Algorithms, Database Systems, Machine Learning, Artificial Intelligence, NLP</p></div>
-    <div class="card edu rv"><h3>Bachelor of Computer Applications (BCA)</h3><div class="co">BMS College of Commerce &amp; Management, Bangalore</div><p>Aug 2020 – Aug 2023</p></div>
-  </div>
+
+<div class="tag">Education</div>
+
+<h2 class="reveal">Academic Background</h2>
+
+<div class="grid2">
+
+<div class="card education reveal">
+
+<h3>Master of Computer Applications (MCA)</h3>
+
+<div class="company">Dr. Ambedkar Institute of Technology · Bengaluru</div>
+
+<p>
+September 2025<br>
+CGPA: 8.56
+</p>
+
+<p style="margin-top:12px">
+Relevant Coursework: Data Structures & Algorithms, Database Systems, Machine Learning, Artificial Intelligence, and Natural Language Processing.
+</p>
+
+</div>
+
+
+<div class="card education reveal">
+
+<h3>Bachelor of Computer Applications (BCA)</h3>
+
+<div class="company">BMS College of Commerce & Management · Bengaluru</div>
+
+<p>
+August 2020 – August 2023<br>
+CGPA: 7.0
+</p>
+
+</div>
+
+</div>
+
 </section>
 
-<div class="band contact" id="contact"><div class="in"><div class="in2 rv">
-  <div class="tag" style="justify-content:center">Contact</div><h2>Let’s build something<br>remarkable</h2>
-  <p>I’m looking for GenAI / LLM engineering roles where I can ship production-grade RAG and agentic systems. Reach out — I’d love to talk.</p>
-  <div class="cl">
-    <a href="mailto:ssahil2407@gmail.com">✉️ ssahil2407@gmail.com</a>
-    <a href="tel:+919623307861">📞 +91 96233 07861</a>
-    <a href="https://www.linkedin.com/in/sahil-suriya-27886a1a9" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/sahilsuriya" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></div></div>
 
-<footer><span>© 2026 Sahil Suriya · GenAI Engineer</span><span>Bangalore, India</span></footer>
+<!-- CONTACT -->
+
+<div class="band contact" id="contact">
+
+<div class="inner">
+
+<div class="contact-content reveal">
+
+<div class="tag" style="justify-content:center">Get In Touch</div>
+
+<h2>
+Let's build something<br>
+meaningful.
+</h2>
+
+<p>
+I'm interested in AI Engineer, Generative AI Engineer, and Agentic AI opportunities where I can contribute to building intelligent products, solving complex engineering problems, and delivering real-world impact.
+</p>
+
+<div class="contact-links">
+
+<a href="mailto:ssahil2407@gmail.com">✉ Email Me</a>
+
+<a href="tel:+919623307861">☎ Call Me</a>
+
+<a href="https://www.linkedin.com/in/sahil-suriya-27886a1a9"
+target="_blank" rel="noopener noreferrer">
+LinkedIn ↗
+</a>
+
+<a href="https://github.com/sahilsuriya"
+target="_blank" rel="noopener noreferrer">
+GitHub ↗
+</a>
+
+<a href="Sahil_Suriya_AI_Engineer_Resume.pdf"
+download>
+Resume ↓
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<span>© 2026 Sahil Suriya. All rights reserved.</span>
+
+<span>AI Engineer · Bengaluru, India</span>
+
+</footer>
+
 
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// Scroll reveal
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting) {
+
+entry.target.classList.add("visible");
+
+observer.unobserve(entry.target);
+
+}
+
+});
+
+}, {threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+observer.observe(element);
+
+});
+
+
+// Mobile navigation
+
+const menuBtn = document.getElementById("menuBtn");
+
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+const isOpen = navLinks.classList.toggle("open");
+
+menuBtn.setAttribute("aria-expanded", isOpen);
+
+menuBtn.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".links a").forEach(link => {
+
+link.addEventListener("click", () => {
+
+navLinks.classList.remove("open");
+
+menuBtn.setAttribute("aria-expanded", "false");
+
+menuBtn.textContent = "☰";
+
+});
+
+});
+
 </script>
+
 </body>
 </html>
